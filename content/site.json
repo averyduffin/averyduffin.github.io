@@ -1,0 +1,25 @@
+{
+  "name": "Avery Duffin",
+  "tagline": "I build things in the open: books, games, tools, and AI agents that work while I sleep.",
+  "intro": "This is a live log of what I'm making. Some of it is finished, a lot of it is in progress, and some of it is just an idea I'm researching. I build most of it with AI coding agents, often overnight, and I post what's real, including what didn't work.",
+  "url": "https://averyduffin.github.io",
+  "now": {
+    "week": "2026-12-07",
+    "stuck": [],
+    "next": [
+      { "project": "ancestor-storybooks", "text": "Illustrations for the first real book." },
+      { "project": "bomb-chirp", "text": "Finish the Android app." },
+      { "project": "books-website", "text": "The 3D rebuild with three.js, and games for the sequels." }
+    ]
+  },
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/averyduffin" },
+    { "label": "Instagram (books)", "url": "https://www.instagram.com/classicsreimagined.books/" }
+  ],
+  "how": [
+    { "title": "Ideas list", "text": "Every idea goes into one running list. Nothing is too small to write down." },
+    { "title": "Agents at night", "text": "AI subscriptions reset whether you use them or not. Overnight, coding agents pick ideas from the list, write a spec, and build them." },
+    { "title": "Morning review", "text": "I read a report on my phone, try what got built, and write down what to change. The agents keep refining it the next night." },
+    { "title": "Ship it", "text": "Things that work end up here, on GitHub, on Amazon, or on phones." }
+  ]
+}

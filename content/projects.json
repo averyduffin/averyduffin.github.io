@@ -1,0 +1,187 @@
+[
+  {
+    "id": "sleepytoken-reports",
+    "title": "sleepytoken-reports",
+    "tagline": "A morning website for AI agents' overnight work.",
+    "status": "shipped",
+    "kind": "Open source",
+    "updated": "2026-12-11",
+    "image": "assets/img/sleepytoken-reports.jpg",
+    "description": "sleepytoken spends leftover AI subscription usage overnight and leaves a text report behind. This turns every night into pages you can read on your phone: what got done, why it was picked, the agents' specs and decisions, and the things they built, one tap away.",
+    "highlights": [
+      "Static HTML, no framework, no build step",
+      "Screenshots of everything the agents built",
+      "MIT licensed"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/averyduffin/sleepytoken-reports"
+      }
+    ],
+    "tags": [
+      "AI agents",
+      "Node.js",
+      "open source"
+    ]
+  },
+  {
+    "id": "treasure-island-and-zombies",
+    "title": "Treasure Island and Zombies",
+    "tagline": "Stevenson's classic, retold with the walking dead. Book one of a YA trilogy.",
+    "status": "shipped",
+    "kind": "Book series",
+    "updated": "2026-12-05",
+    "image": "assets/img/treasure-island-and-zombies.jpg",
+    "description": "The Black Rot came home with the ships from the Spanish Main. Jim Hawkins, Long John Silver and a treasure that holds the only cure. Book one is out; the sequels, Kidnapped and Zombies and The Ebb-Tide and Zombies, are written and coming soon.",
+    "highlights": [
+      "Book 1 on Amazon (ebook, paperback, hardcover)",
+      "Books 2 and 3 written",
+      "Covers painted with AI"
+    ],
+    "links": [
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/dp/B0HQRQRCH5"
+      }
+    ],
+    "tags": [
+      "writing",
+      "YA",
+      "classics reimagined"
+    ]
+  },
+  {
+    "id": "peter-pan-and-the-second-star",
+    "title": "Peter Pan and the Second Star",
+    "tagline": "J. M. Barrie's classic as a teen space opera.",
+    "status": "shipped",
+    "kind": "Book series",
+    "updated": "2026-12-02",
+    "image": "assets/img/peter-pan-and-the-second-star.jpg",
+    "description": "A nursery window 140 floors above New London, a boy who can fly, and a way through the second star where every jump costs a memory. Book one of The Neverland Saga; book two, Peter Pan and the Halcyon Hotel, came from a dream and is drafted.",
+    "highlights": [
+      "Book 1 on Amazon, illustrated with 12 full-page scenes",
+      "Book 2 first draft complete"
+    ],
+    "links": [
+      {
+        "label": "Amazon",
+        "url": "https://www.amazon.com/dp/B0HSJB33MK"
+      }
+    ],
+    "tags": [
+      "writing",
+      "sci-fi",
+      "classics reimagined"
+    ]
+  },
+  {
+    "id": "books-website",
+    "title": "Books website with games",
+    "tagline": "One home for my books, with a playable game for each one.",
+    "status": "shipped",
+    "builtBy": "ai-agents",
+    "kind": "Website",
+    "updated": "2026-12-14",
+    "image": "assets/img/books-website.jpg",
+    "description": "Plain HTML and JavaScript with three.js 3D. One page per book with its Amazon link, and a game for each: Zombie Island for Treasure Island and Zombies, Swamp Run and The Pale Wood for its sequels, and a game for each Peter Pan book. All five games have sound made in code, with no audio files.",
+    "highlights": [
+      "A game per book, playable on a phone",
+      "3D graphics with three.js",
+      "Built overnight by AI agents, refined each morning"
+    ],
+    "links": [
+      {
+        "label": "Visit the site",
+        "url": "https://averyduffin.github.io/classics-reimagined/"
+      }
+    ],
+    "tags": [
+      "games",
+      "three.js",
+      "AI-built"
+    ]
+  },
+  {
+    "id": "bomb-chirp",
+    "title": "Bomb Chirp",
+    "tagline": "Pass the bomb from phone to phone using only sound.",
+    "status": "building",
+    "kind": "Game · Android",
+    "updated": "2026-12-11",
+    "image": "assets/img/bomb-chirp.jpg",
+    "description": "Phones in the same room talk to each other with short chirps, a tiny modem built in the browser: 18 tones, error checking, audible or near-ultrasonic. Tap an animal to throw the bomb before the fuse runs out. Becoming an Android app.",
+    "highlights": [
+      "No servers, no internet, just sound",
+      "53 tests including noisy and echoey rooms",
+      "Android app in progress"
+    ],
+    "links": [],
+    "tags": [
+      "games",
+      "audio",
+      "Android"
+    ]
+  },
+  {
+    "id": "ancestor-storybooks",
+    "title": "Ancestor storybooks",
+    "tagline": "Turning family history into picture books kids actually want to read.",
+    "status": "building",
+    "kind": "Product experiment",
+    "updated": "2026-12-11",
+    "image": "assets/img/storybook-sample.jpg",
+    "description": "Most family-history research ends up in a database nobody in the family reads. This takes an ancestor's records and stories and makes a printable children's picture book, with a page showing exactly how they're connected to the reader. The first real book, about a Dutch baker who sailed to America in 1901, is being illustrated now. (The picture shows a made-up sample family.)",
+    "highlights": [
+      "Researched what people struggle with first",
+      "Every fact comes from real records",
+      "Real family data never leaves my machine"
+    ],
+    "links": [],
+    "tags": [
+      "family history",
+      "picture books",
+      "Node.js"
+    ]
+  },
+  {
+    "id": "price-match",
+    "title": "Price-match checker",
+    "tagline": "Can a store check a price-match claim in seconds?",
+    "status": "research",
+    "kind": "Business idea",
+    "updated": "2026-12-11",
+    "image": "",
+    "description": "When a customer asks a store to match a competitor's price, staff have to trust a screenshot. I'm researching whether a tool that verifies the price, item and stock on the spot already exists, and whether stores would pay for one.",
+    "highlights": [
+      "Researching existing tools and retailers' policies"
+    ],
+    "links": [],
+    "tags": [
+      "retail",
+      "research"
+    ]
+  },
+  {
+    "id": "home-automation",
+    "title": "Home automation server",
+    "tagline": "A small server that runs my scheduled jobs and talks to my phone.",
+    "status": "shipped",
+    "kind": "Tools",
+    "updated": "2026-12-09",
+    "image": "",
+    "description": "A Node.js dashboard that runs scheduled jobs, plus an Android app that gets push notifications and approves social posts before they go out. It also runs the overnight AI agents and sends me the morning report.",
+    "highlights": [
+      "Self-hosted push notifications",
+      "Android companion app",
+      "Overnight AI agent runs"
+    ],
+    "links": [],
+    "tags": [
+      "Node.js",
+      "Android",
+      "self-hosted"
+    ]
+  }
+]

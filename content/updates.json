@@ -1,0 +1,9 @@
+[
+  { "date": "2026-12-14", "project": "books-website", "text": "The books website is live, with an Amazon link for each published book and a game for every book." },
+  { "date": "2026-12-11", "project": "sleepytoken-reports", "text": "Open-sourced sleepytoken-reports on GitHub." },
+  { "date": "2026-12-11", "project": "ancestor-storybooks", "text": "Wrote the first real book, about a Dutch baker who sailed to America in 1901. Illustrations are next." },
+  { "date": "2026-12-11", "project": "books-website", "text": "Real covers, a game for every book, and the start of a 3D rebuild with three.js." },
+  { "date": "2026-12-11", "project": "bomb-chirp", "text": "Added clear how-to-play rules; started the Android app." },
+  { "date": "2026-12-10", "project": "ancestor-storybooks", "text": "Researched what people struggle with in family history. The top pain: nobody in the family reads the research." },
+  { "date": "2026-12-09", "project": "home-automation", "text": "AI agents now run every night on my server and send me a morning report." }
+]

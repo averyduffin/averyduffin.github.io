@@ -1,13 +1,73 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Avery Duffin · What I'm building</title>
+  <meta name="description" content="A live log of the books, games, tools and AI-agent experiments I'm building.">
+  <meta property="og:title" content="Avery Duffin · What I'm building">
+  <meta property="og:description" content="Books, games, tools, and AI agents that work while I sleep.">
+  <meta property="og:image" content="https://averyduffin.github.io/assets/img/sleepytoken-reports.jpg">
+  <meta property="og:url" content="https://averyduffin.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://averyduffin.github.io/">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="alternate" type="application/atom+xml" title="Avery Duffin · Log" href="feed.xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div id="star-label" class="star-label" hidden></div>
+
+  <header class="hero">
+    <nav class="top">
+      <a class="brand" href="#">AD</a>
+      <div><a href="#now">Now</a><a href="#projects">Projects</a><a href="#log">Log</a><a href="#how">How</a></div>
+    </nav>
+    <div class="hero-text">
+      <p class="eyebrow">Building in the open</p>
+      <h1 id="name">Avery Duffin</h1>
+      <p id="tagline" class="tagline">I build things in the open: books, games, tools, and AI agents that work while I sleep.</p>
+      <p class="hint" id="hint">Each star is a project. Tap one.</p>
+      <div id="links" class="links"></div>
+    </div>
+    <a class="scroll" href="#now" aria-label="Scroll down">↓</a>
+  </header>
+
+  <main id="main">
+    <section id="now" class="band">
+      <h2>Now</h2>
+      <p id="intro" class="lede"></p>
+      <div id="now-list" class="now-list"></div>
+    </section>
+
+    <section id="projects" class="band">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <div id="filters" class="filters" role="group" aria-label="Filter projects by status"></div>
+      </div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="log" class="band">
+      <div class="section-head"><h2>Log</h2><a class="btn" href="feed.xml">Follow (RSS/Atom)</a></div>
+      <ol id="updates" class="updates"></ol>
+    </section>
+
+    <section id="how" class="band">
+      <h2>How I build</h2>
+      <div id="how-steps" class="how"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Plain HTML, JavaScript and <a href="https://threejs.org">three.js</a>. No tracking cookies. <span id="updated"></span></p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
 </html>

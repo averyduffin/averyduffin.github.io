@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Avery Duffin · Log</title>
+  <subtitle>I build things in the open: books, games, tools, and AI agents that work while I sleep.</subtitle>
+  <link href="https://averyduffin.github.io/"/>
+  <link rel="self" href="https://averyduffin.github.io/feed.xml"/>
+  <id>https://averyduffin.github.io/</id>
+  <updated>2026-12-14T12:00:00Z</updated>
+  <author><name>Avery Duffin</name></author>
+  <entry>
+    <title>Books website with games: The books website is live, with an Amazon link for each published book and a game for every…</title>
+    <link href="https://averyduffin.github.io/p/books-website.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-0479f6ec</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>The books website is live, with an Amazon link for each published book and a game for every book.</summary>
+  </entry>
+  <entry>
+    <title>sleepytoken-reports: Open-sourced sleepytoken-reports on GitHub.</title>
+    <link href="https://averyduffin.github.io/p/sleepytoken-reports.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-11-eca4a5ae</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Open-sourced sleepytoken-reports on GitHub.</summary>
+  </entry>
+  <entry>
+    <title>Ancestor storybooks: Wrote the first real book, about a Dutch baker who sailed to America in 1901. Illustrations are …</title>
+    <link href="https://averyduffin.github.io/p/ancestor-storybooks.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-11-3edec860</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Wrote the first real book, about a Dutch baker who sailed to America in 1901. Illustrations are next.</summary>
+  </entry>
+  <entry>
+    <title>Books website with games: Real covers, a game for every book, and the start of a 3D rebuild with three.js.</title>
+    <link href="https://averyduffin.github.io/p/books-website.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-11-013fedc7</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Real covers, a game for every book, and the start of a 3D rebuild with three.js.</summary>
+  </entry>
+  <entry>
+    <title>Bomb Chirp: Added clear how-to-play rules; started the Android app.</title>
+    <link href="https://averyduffin.github.io/p/bomb-chirp.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-11-2c5dff90</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <summary>Added clear how-to-play rules; started the Android app.</summary>
+  </entry>
+  <entry>
+    <title>Ancestor storybooks: Researched what people struggle with in family history. The top pain: nobody in the family reads…</title>
+    <link href="https://averyduffin.github.io/p/ancestor-storybooks.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-10-2c0a3e15</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <summary>Researched what people struggle with in family history. The top pain: nobody in the family reads the research.</summary>
+  </entry>
+  <entry>
+    <title>Home automation server: AI agents now run every night on my server and send me a morning report.</title>
+    <link href="https://averyduffin.github.io/p/home-automation.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-09-77d7ae84</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary>AI agents now run every night on my server and send me a morning report.</summary>
+  </entry>
+</feed>
