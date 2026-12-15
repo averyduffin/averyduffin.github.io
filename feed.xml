@@ -5,8 +5,99 @@
   <link href="https://averyduffin.github.io/"/>
   <link rel="self" href="https://averyduffin.github.io/feed.xml"/>
   <id>https://averyduffin.github.io/</id>
-  <updated>2026-12-14T12:00:00Z</updated>
+  <updated>2026-12-15T12:00:00Z</updated>
   <author><name>Avery Duffin</name></author>
+  <entry>
+    <title>Comedy Classics: The Bungle Book has a full first draft. Around the World in Eighty Naps is next.</title>
+    <link href="https://averyduffin.github.io/p/comedy-classics.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-15-98433acc</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <summary>The Bungle Book has a full first draft. Around the World in Eighty Naps is next.</summary>
+  </entry>
+  <entry>
+    <title>Kidnapped and Zombies: Kidnapped and Zombies, Book 2 of Treasure Island and Zombies, is on Amazon.</title>
+    <link href="https://averyduffin.github.io/p/kidnapped-and-zombies.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-fe810a34</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Kidnapped and Zombies, Book 2 of Treasure Island and Zombies, is on Amazon.</summary>
+  </entry>
+  <entry>
+    <title>The Ebb-Tide and Zombies: The first draft of The Ebb-Tide and Zombies, the series finale, is complete.</title>
+    <link href="https://averyduffin.github.io/p/the-ebb-tide-and-zombies.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-f880fcbc</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>The first draft of The Ebb-Tide and Zombies, the series finale, is complete.</summary>
+  </entry>
+  <entry>
+    <title>Peter Pan and the Halcyon Hotel: The first draft of Peter Pan and the Halcyon Hotel is complete.</title>
+    <link href="https://averyduffin.github.io/p/peter-pan-and-the-halcyon-hotel.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-d86fe29b</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>The first draft of Peter Pan and the Halcyon Hotel is complete.</summary>
+  </entry>
+  <entry>
+    <title>Comedy Classics: Added Comedy Classics: A Christmas Karen has a full draft, The Bungle Book is next.</title>
+    <link href="https://averyduffin.github.io/p/comedy-classics.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-323bd114</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added Comedy Classics: A Christmas Karen has a full draft, The Bungle Book is next.</summary>
+  </entry>
+  <entry>
+    <title>gutenpress: Added gutenpress, a pipeline that turns a public-domain book into a KDP package.</title>
+    <link href="https://averyduffin.github.io/p/gutenpress.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-acedd663</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added gutenpress, a pipeline that turns a public-domain book into a KDP package.</summary>
+  </entry>
+  <entry>
+    <title>Personal tools: Added my browser-only tools site. The first one turns images into a PDF.</title>
+    <link href="https://averyduffin.github.io/p/personal-tools.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-1d7f8a02</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added my browser-only tools site. The first one turns images into a PDF.</summary>
+  </entry>
+  <entry>
+    <title>Audiobook maker: Added the multi-voice audiobook maker, made first for Treasure Island and Zombies.</title>
+    <link href="https://averyduffin.github.io/p/audiobook-maker.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-aea95a34</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added the multi-voice audiobook maker, made first for Treasure Island and Zombies.</summary>
+  </entry>
+  <entry>
+    <title>Book trailers: Added book trailers made in code. The first is for Treasure Island and Zombies.</title>
+    <link href="https://averyduffin.github.io/p/book-trailers.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-b10ad584</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added book trailers made in code. The first is for Treasure Island and Zombies.</summary>
+  </entry>
+  <entry>
+    <title>Family history database: Added a tool that turns a family-tree export into one file an AI can answer questions about.</title>
+    <link href="https://averyduffin.github.io/p/family-history-database.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-c54e7f32</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added a tool that turns a family-tree export into one file an AI can answer questions about.</summary>
+  </entry>
+  <entry>
+    <title>Family history stats: Added an infographic of fun family-tree statistics.</title>
+    <link href="https://averyduffin.github.io/p/family-history-stats.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-7314fd95</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added an infographic of fun family-tree statistics.</summary>
+  </entry>
+  <entry>
+    <title>Desktop control for Claude: Added an MCP server that lets Claude Code see and control a Linux desktop.</title>
+    <link href="https://averyduffin.github.io/p/desktop-control.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-59f11b5f</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added an MCP server that lets Claude Code see and control a Linux desktop.</summary>
+  </entry>
+  <entry>
+    <title>Home automation server: Added the Android companion app: view and run jobs, read logs, get push notifications.</title>
+    <link href="https://averyduffin.github.io/p/home-automation.html"/>
+    <id>https://averyduffin.github.io/#log-2026-12-14-2fb26226</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary>Added the Android companion app: view and run jobs, read logs, get push notifications.</summary>
+  </entry>
   <entry>
     <title>Books website with games: The books website is live, with an Amazon link for each published book and a game for every…</title>
     <link href="https://averyduffin.github.io/p/books-website.html"/>

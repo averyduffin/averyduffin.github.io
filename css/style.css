@@ -104,6 +104,7 @@ h2 { font: 700 clamp(28px, 5vw, 40px) var(--display); margin: 0 0 14px; }
 /* Cards: title links to the project page */
 .card h3 a { color: inherit; text-decoration: none; } .card h3 a:hover { text-decoration: underline; }
 .btn.primary { background: rgb(255 210 138 / .16); border-color: rgb(255 210 138 / .4); color: var(--accent); }
+span.btn.soon { color: var(--muted, #aab); border-style: dashed; cursor: default; } span.btn.soon:hover { background: none; }
 button.btn { font-family: inherit; cursor: pointer; } .btn[hidden] { display: none; }
 .badge-ai { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #d9c8ff;
   padding: 3px 10px; border-radius: 999px; border: 1px solid rgb(201 160 255 / .45); background: rgb(201 160 255 / .1); }

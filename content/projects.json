@@ -31,18 +31,22 @@
     "tagline": "Stevenson's classic, retold with the walking dead. Book one of a YA trilogy.",
     "status": "shipped",
     "kind": "Book series",
-    "updated": "2026-12-05",
+    "updated": "2026-12-14",
     "image": "assets/img/treasure-island-and-zombies.jpg",
-    "description": "The Black Rot came home with the ships from the Spanish Main. Jim Hawkins, Long John Silver and a treasure that holds the only cure. Book one is out; the sequels, Kidnapped and Zombies and The Ebb-Tide and Zombies, are written and coming soon.",
+    "description": "The Black Rot came home with the ships from the Spanish Main. Jim Hawkins, Long John Silver and a treasure that holds the only cure. Books 1 and 2 are out; Book 3, The Ebb-Tide and Zombies, is written and coming soon.",
     "highlights": [
-      "Book 1 on Amazon (ebook, paperback, hardcover)",
-      "Books 2 and 3 written",
+      "Books 1 and 2 on Amazon",
+      "Book 3 written",
       "Covers painted with AI"
     ],
     "links": [
       {
-        "label": "Amazon",
+        "label": "Buy Book 1 on Amazon",
         "url": "https://www.amazon.com/dp/B0HQRQRCH5"
+      },
+      {
+        "label": "Buy Book 2 on Amazon",
+        "url": "https://www.amazon.com/dp/B0HV12J4V1"
       }
     ],
     "tags": [
@@ -66,7 +70,7 @@
     ],
     "links": [
       {
-        "label": "Amazon",
+        "label": "Buy on Amazon",
         "url": "https://www.amazon.com/dp/B0HSJB33MK"
       }
     ],
@@ -169,12 +173,12 @@
     "tagline": "A small server that runs my scheduled jobs and talks to my phone.",
     "status": "shipped",
     "kind": "Tools",
-    "updated": "2026-12-09",
+    "updated": "2026-12-14",
     "image": "",
-    "description": "A Node.js dashboard that runs scheduled jobs, plus an Android app that gets push notifications and approves social posts before they go out. It also runs the overnight AI agents and sends me the morning report.",
+    "description": "A Node.js dashboard that runs scheduled jobs, plus an Android companion app that views and runs jobs, reads logs and gets push notifications over a private network. It also runs the overnight AI agents and sends me the morning report.",
     "highlights": [
       "Self-hosted push notifications",
-      "Android companion app",
+      "Android app: view and run jobs, read logs",
       "Overnight AI agent runs"
     ],
     "links": [],
@@ -182,6 +186,233 @@
       "Node.js",
       "Android",
       "self-hosted"
+    ]
+  },
+  {
+    "id": "kidnapped-and-zombies",
+    "title": "Kidnapped and Zombies",
+    "tagline": "Book 2 of Treasure Island and Zombies, based on Stevenson's Kidnapped.",
+    "status": "shipped",
+    "kind": "Book",
+    "updated": "2026-12-14",
+    "image": "assets/img/kidnapped-and-zombies.jpg",
+    "imageAlt": "Cover of Kidnapped and Zombies",
+    "description": "The sequel to Treasure Island and Zombies, built on Robert Louis Stevenson's Kidnapped. Now on Amazon.",
+    "highlights": [
+      "On Amazon",
+      "Book 2 of 3"
+    ],
+    "links": [
+      {
+        "label": "Buy on Amazon",
+        "url": "https://www.amazon.com/dp/B0HV12J4V1"
+      }
+    ],
+    "tags": [
+      "writing",
+      "YA",
+      "classics reimagined"
+    ]
+  },
+  {
+    "id": "the-ebb-tide-and-zombies",
+    "title": "The Ebb-Tide and Zombies",
+    "tagline": "The finale of Treasure Island and Zombies, based on Stevenson & Osbourne's The Ebb-Tide.",
+    "status": "building",
+    "kind": "Book",
+    "updated": "2026-12-14",
+    "image": "assets/img/the-ebb-tide-and-zombies.jpg",
+    "imageAlt": "Cover of The Ebb-Tide and Zombies",
+    "description": "Book 3, the last of the series, built on The Ebb-Tide by Robert Louis Stevenson and Lloyd Osbourne. The first draft is complete. Coming soon to Amazon.",
+    "highlights": [
+      "First draft complete",
+      "Book 3 of 3"
+    ],
+    "links": [],
+    "tags": [
+      "writing",
+      "YA",
+      "classics reimagined"
+    ]
+  },
+  {
+    "id": "peter-pan-and-the-halcyon-hotel",
+    "title": "Peter Pan and the Halcyon Hotel",
+    "tagline": "The Neverland Saga, Book Two.",
+    "status": "building",
+    "kind": "Book",
+    "updated": "2026-12-14",
+    "image": "assets/img/peter-pan-and-the-halcyon-hotel.jpg",
+    "imageAlt": "Cover of Peter Pan and the Halcyon Hotel",
+    "description": "The second book of The Neverland Saga, after Peter Pan and the Second Star. The first draft is complete. Coming soon to Amazon.",
+    "highlights": [
+      "First draft complete",
+      "Book 2 of The Neverland Saga"
+    ],
+    "links": [],
+    "tags": [
+      "writing",
+      "sci-fi",
+      "classics reimagined"
+    ]
+  },
+  {
+    "id": "comedy-classics",
+    "title": "Comedy Classics",
+    "tagline": "Funny retellings of public-domain classics, in a Princess Bride-style voice.",
+    "status": "building",
+    "builtBy": "ai-agents",
+    "kind": "Books",
+    "updated": "2026-12-15",
+    "image": "",
+    "description": "Classic stories retold for laughs. Two first drafts are done: A Christmas Karen (about 27,000 words) and The Bungle Book (about 28,500 words, told by a nervous tour guide on the Official Kipling Heritage Walk). Around the World in Eighty Naps is next, and 16 more titles are pitched, like Moby Duck, War and Peas, Beowoof and The Selfie of Dorian Gray. AI agents write them overnight. None are published yet.",
+    "highlights": [
+      "A Christmas Karen: first draft done",
+      "The Bungle Book: first draft done",
+      "Around the World in Eighty Naps is next",
+      "16 more titles pitched"
+    ],
+    "links": [],
+    "tags": [
+      "writing",
+      "comedy",
+      "AI-built"
+    ]
+  },
+  {
+    "id": "gutenpress",
+    "title": "gutenpress",
+    "tagline": "Turns a public-domain book into a ready-to-upload KDP package.",
+    "status": "building",
+    "kind": "Tools",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "A republishing pipeline for Amazon KDP. It takes a Project Gutenberg book and makes an \"Annotated & Illustrated\" edition as a ready-to-upload package: ebook, print interior, covers, metadata and compliance checklists. Publishing stays manual on purpose.",
+    "highlights": [
+      "Project Gutenberg in, KDP package out",
+      "Covers, metadata and checklists included",
+      "Publishing stays manual, on purpose"
+    ],
+    "links": [],
+    "tags": [
+      "publishing",
+      "automation"
+    ]
+  },
+  {
+    "id": "personal-tools",
+    "title": "Personal tools",
+    "tagline": "Small browser-only utilities. Your files never leave your machine.",
+    "status": "building",
+    "kind": "Tools",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "A small site of utilities that run entirely in the browser. The first is Images → PDF: drop images, reorder them, pick a page size and quality, and download one PDF.",
+    "highlights": [
+      "Runs in the browser, nothing uploaded",
+      "First tool: Images → PDF"
+    ],
+    "links": [],
+    "tags": [
+      "web",
+      "Vite",
+      "React"
+    ]
+  },
+  {
+    "id": "audiobook-maker",
+    "title": "Audiobook maker",
+    "tagline": "Turns a novel into a multi-voice audiobook.",
+    "status": "building",
+    "kind": "Tools",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "Gives every character in a novel their own text-to-speech voice and turns the book into a multi-voice audiobook. Made for Treasure Island and Zombies.",
+    "highlights": [
+      "A different voice per character",
+      "Made for Treasure Island and Zombies"
+    ],
+    "links": [],
+    "tags": [
+      "audio",
+      "text-to-speech"
+    ]
+  },
+  {
+    "id": "book-trailers",
+    "title": "Book trailers",
+    "tagline": "30-second vertical book trailers, made in code.",
+    "status": "building",
+    "kind": "Video",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "Makes short vertical video trailers from a book's scene art: slow pan-and-zoom, a narrator voice, burned-in captions and theme music, all generated by code. The first is for Treasure Island and Zombies.",
+    "highlights": [
+      "30 seconds, vertical, phone-ready",
+      "Narration, captions and music",
+      "First trailer: Treasure Island and Zombies"
+    ],
+    "links": [],
+    "tags": [
+      "video",
+      "automation"
+    ]
+  },
+  {
+    "id": "family-history-database",
+    "title": "Family history database",
+    "tagline": "A family-tree export turned into one clean file you can ask questions about.",
+    "status": "building",
+    "kind": "Tools",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "Turns a GEDCOM family-tree export into one clean JSON file (people, relationships, dates, stories and photo paths), fully offline, so you or an AI assistant can answer questions about your family history.",
+    "highlights": [
+      "Reads standard GEDCOM exports",
+      "Runs fully offline",
+      "Made for asking an AI assistant questions"
+    ],
+    "links": [],
+    "tags": [
+      "family history",
+      "data"
+    ]
+  },
+  {
+    "id": "family-history-stats",
+    "title": "Family history stats",
+    "tagline": "Fun statistics from a family tree, as an infographic.",
+    "status": "building",
+    "kind": "Tools",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "Draws an infographic of fun statistics from a family tree.",
+    "highlights": [],
+    "links": [],
+    "tags": [
+      "family history",
+      "dataviz"
+    ]
+  },
+  {
+    "id": "desktop-control",
+    "title": "Desktop control for Claude",
+    "tagline": "Lets Claude Code see and use a Linux desktop.",
+    "status": "building",
+    "kind": "Tools",
+    "updated": "2026-12-14",
+    "image": "",
+    "description": "A small MCP server that lets Claude Code see and control a Linux (GNOME Wayland) desktop: screenshots, mouse, keyboard and scrolling.",
+    "highlights": [
+      "Screenshots, mouse, keyboard, scroll",
+      "GNOME on Wayland",
+      "MCP server for Claude Code"
+    ],
+    "links": [],
+    "tags": [
+      "AI agents",
+      "MCP",
+      "Linux"
     ]
   }
 ]

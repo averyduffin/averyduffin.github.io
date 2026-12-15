@@ -17,7 +17,8 @@ function card(p) {
   const pic = p.image
     ? `<div class="pic ${/cover|zombies|peter-pan/.test(p.image) ? 'cover' : ''}" style="background-image:url('${esc(p.image)}')" role="img" aria-label="${esc(p.title)}"></div>`
     : `<div class="pic none">${ICON[p.status] ?? '✦'}</div>`;
-  const links = (p.links || []).map((l) => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('');
+  const links = (p.links || []).map((l) => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')
+    || (/\bbooks?\b/i.test(p.kind || '') ? '<span class="btn soon">Coming soon</span>' : ''); // same rule as tools/pages.mjs
   return `<article class="card" id="p-${esc(p.id)}" data-status="${esc(p.status)}">
     ${pic}
     <div class="body">

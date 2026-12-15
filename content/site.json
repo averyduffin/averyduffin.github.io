@@ -9,7 +9,8 @@
     "next": [
       { "project": "ancestor-storybooks", "text": "Illustrations for the first real book." },
       { "project": "bomb-chirp", "text": "Finish the Android app." },
-      { "project": "books-website", "text": "The 3D rebuild with three.js, and games for the sequels." }
+      { "project": "books-website", "text": "The 3D rebuild with three.js, and games for the sequels." },
+      { "project": "comedy-classics", "text": "Around the World in Eighty Naps, after The Bungle Book." }
     ]
   },
   "links": [
