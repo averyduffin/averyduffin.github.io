@@ -1,10 +1,11 @@
 // Renders the site from content/*.json and starts the 3D sky. Add a project or an update by editing the JSON only.
-const STATUS = { building: 'Building', shipped: 'Shipped', research: 'Researching', idea: 'Idea' }; // same order as the cards
+import { STATUS, shows, options, fromQuery, toQuery } from './filters.js';
 const ICON = { shipped: '✦', building: '🛠', research: '🔎', idea: '💡' };
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = (d) => new Date(`${d}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 const $ = (id) => document.getElementById(id);
 const BUILT_BY = { 'ai-agents': 'Built overnight by AI agents' };
+const NOW_MAX = 5, LOG_MAX = 8; // items shown before "more"
 const page = (p) => `p/${encodeURIComponent(p.id)}.html`;
 
 async function load(name) {
@@ -34,12 +35,14 @@ function card(p) {
   </article>`;
 }
 
-// The "Now" strip: what's being built (from project statuses), what's stuck and what's next (from site.json, written by hand).
+// The "Now" strip: what's being built (projects with status "building"), what's stuck and what's next (from site.json, written by hand).
 function nowStrip(now, projects) {
   const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
   const item = (x) => `<li>${byId[x.project] ? `<a href="#p-${esc(x.project)}" data-id="${esc(x.project)}">${esc(byId[x.project].title)}</a>: ` : ''}${esc(x.text)}</li>`;
-  const building = projects.filter((p) => p.status === 'building' || p.status === 'research')
-    .map((p) => item({ project: p.id, text: p.tagline })).join('');
+  // Newest first; past the first few, link to the filtered grid instead of a wall of text on phones.
+  const active = projects.filter((p) => p.status === 'building').sort((a, b) => b.updated.localeCompare(a.updated));
+  const building = active.slice(0, NOW_MAX).map((p) => item({ project: p.id, text: p.tagline })).join('')
+    + (active.length > NOW_MAX ? `<li class="more"><a href="?status=building#projects" data-filter="building">+ ${active.length - NOW_MAX} more in progress →</a></li>` : '');
   const col = (title, cls, body) => `<div class="now-col ${cls}"><h3>${title}</h3>${body}</div>`;
   // Say so when the hand-written part hasn't been touched for over two weeks, instead of pretending it's current.
   const age = now.week ? (Date.now() - new Date(`${now.week}T12:00:00`)) / 864e5 : 0;
@@ -51,11 +54,25 @@ function nowStrip(now, projects) {
   ].join('')}</div>`;
 }
 
+// Two filter groups (type and status), combined. The choice is kept in the URL so a filtered view can be shared.
+let allProjects = [], filter = { status: 'all', type: 'all' };
+function setFilter(f, push = true) {
+  filter = f;
+  const group = (g, title) => `<div class="filter-group" role="group" aria-label="${title}">${options(allProjects, g, f).map((o) =>
+    `<button type="button" data-g="${g}" data-v="${o.value}" aria-pressed="${f[g] === o.value}"${o.count || f[g] === o.value ? '' : ' disabled'}>${o.label} <span class="n">${o.count}</span></button>`).join('')}</div>`;
+  const had = $('filters').contains(document.activeElement) && document.activeElement.dataset;
+  $('filters').innerHTML = group('type', 'Filter projects by type') + group('status', 'Filter projects by status');
+  if (had) $('filters').querySelector(`[data-g="${had.g}"][data-v="${had.v}"]`)?.focus(); // keep keyboard focus after re-render
+  let n = 0;
+  for (const p of allProjects) { const c = $(`p-${p.id}`); if (c) { c.hidden = !shows(p, f); n += !c.hidden; } }
+  $('filter-empty').hidden = n > 0;
+  if (push) history.replaceState(null, '', `${location.pathname}${toQuery(f)}${location.hash}`);
+}
+
 export function focusProject(id) {
   const el = $(`p-${id}`);
   if (!el) return;
-  const f = $('filters').querySelector('[data-f="all"]');
-  if (el.hidden && f) f.click();
+  if (el.hidden) setFilter({ status: 'all', type: 'all' });
   el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   el.querySelector('details')?.setAttribute('open', '');
   el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
@@ -72,20 +89,27 @@ async function main() {
   $('links').innerHTML = site.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
 
   $('now-list').innerHTML = nowStrip(site.now || {}, projects);
-  $('now-list').addEventListener('click', (e) => { const a = e.target.closest('[data-id]'); if (a) { e.preventDefault(); focusProject(a.dataset.id); } });
+  $('now-list').addEventListener('click', (e) => {
+    const a = e.target.closest('[data-id]'); if (a) { e.preventDefault(); focusProject(a.dataset.id); }
+    const m = e.target.closest('[data-filter]'); if (m) { e.preventDefault(); setFilter({ status: m.dataset.filter, type: 'all' }); $('projects').scrollIntoView(); }
+  });
 
   $('grid').innerHTML = projects.map(card).join('');
-  const present = ['all', ...Object.keys(STATUS).filter((s) => projects.some((p) => p.status === s))];
-  $('filters').innerHTML = present.map((s, i) => `<button type="button" data-f="${s}" aria-pressed="${i === 0}">${s === 'all' ? 'All' : STATUS[s]}</button>`).join('');
+  allProjects = projects;
+  setFilter(fromQuery(location.search), false);
   $('filters').addEventListener('click', (e) => {
-    const b = e.target.closest('button'); if (!b) return;
-    $('filters').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    document.querySelectorAll('.card').forEach((c) => (c.hidden = b.dataset.f !== 'all' && c.dataset.status !== b.dataset.f));
+    const b = e.target.closest('button[data-g]'); if (!b) return;
+    setFilter({ ...filter, [b.dataset.g]: b.dataset.v });
   });
+  $('filter-reset').addEventListener('click', () => setFilter({ status: 'all', type: 'all' }));
 
   const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
   updates.sort((a, b) => b.date.localeCompare(a.date));
-  $('updates').innerHTML = updates.map((u) => `<li><time datetime="${esc(u.date)}">${fmt(u.date)}</time>${byId[u.project] ? `<a href="#p-${esc(u.project)}" data-id="${esc(u.project)}">${esc(byId[u.project].title)}</a> · ` : ''}${esc(u.text)}</li>`).join('');
+  $('updates').innerHTML = updates.map((u, i) => `<li${i >= LOG_MAX ? ' hidden' : ''}><time datetime="${esc(u.date)}">${fmt(u.date)}</time>${byId[u.project] ? `<a href="#p-${esc(u.project)}" data-id="${esc(u.project)}">${esc(byId[u.project].title)}</a> · ` : ''}${esc(u.text)}</li>`).join('');
+  if (updates.length > LOG_MAX) {
+    $('log-more').hidden = false; $('log-more').textContent = `Show all ${updates.length} entries`;
+    $('log-more').addEventListener('click', () => { $('updates').querySelectorAll('li[hidden]').forEach((li) => (li.hidden = false)); $('log-more').hidden = true; });
+  }
   $('updates').addEventListener('click', (e) => { const a = e.target.closest('[data-id]'); if (a) { e.preventDefault(); focusProject(a.dataset.id); } });
   $('how-steps').innerHTML = site.how.map((h) => `<div><b>${esc(h.title)}</b><p>${esc(h.text)}</p></div>`).join('');
   if (updates[0]) $('updated').textContent = `Last updated ${fmt(updates[0].date)}.`;

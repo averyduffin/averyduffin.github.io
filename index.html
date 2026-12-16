@@ -48,14 +48,16 @@
     <section id="projects" class="band">
       <div class="section-head">
         <h2>Projects</h2>
-        <div id="filters" class="filters" role="group" aria-label="Filter projects by status"></div>
+        <div id="filters" class="filters"></div>
       </div>
       <div id="grid" class="grid"></div>
+      <p id="filter-empty" class="muted filter-empty" hidden>No projects match both filters. <button type="button" id="filter-reset" class="btn">Show all</button></p>
     </section>
 
     <section id="log" class="band">
       <div class="section-head"><h2>Log</h2><a class="btn" href="feed.xml">Follow (RSS/Atom)</a></div>
       <ol id="updates" class="updates"></ol>
+      <button type="button" id="log-more" class="btn" hidden></button>
     </section>
 
     <section id="how" class="band">

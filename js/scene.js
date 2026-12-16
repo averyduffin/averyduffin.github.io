@@ -90,7 +90,17 @@ export function startSky(canvas, projects, { onPick, label, statusName }) {
   sgeo.setAttribute('aSize', new THREE.BufferAttribute(size, 1)); sgeo.setAttribute('aPhase', new THREE.BufferAttribute(phase, 1));
   world.add(new THREE.Points(sgeo, new THREE.ShaderMaterial({ uniforms, vertexShader: STAR_VERT, fragmentShader: STAR_FRAG, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })));
 
-  // Project stars on a gentle spiral, joined into a constellation
+  // Project stars on a gentle spiral, joined into a constellation: a minimum spanning tree on screen (x, y), so each star
+  // links to a near neighbour instead of a line zig-zagging across the whole sky in list order.
+  const constellation = (p) => {
+    const seg = [], inTree = [0], d = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+    while (inTree.length < p.length) {
+      let best = null;
+      for (const i of inTree) p.forEach((q, j) => { if (!inTree.includes(j) && (!best || d(p[i], q) < best[2])) best = [i, j, d(p[i], q)]; });
+      seg.push(p[best[0]], p[best[1]]); inTree.push(best[1]);
+    }
+    return seg;
+  };
   const stars = [], pts = [], byId = {};
   const hitGeo = new THREE.SphereGeometry(1.3, 8, 6);
   const hitMat = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false });
@@ -105,7 +115,7 @@ export function startSky(canvas, projects, { onPick, label, statusName }) {
     hit.userData = { project: p, halo, core, phase: rand() * 6.28, glow: 0, target: 0 };
     world.add(halo, core, hit); stars.push(hit); pts.push(at); byId[p.id] = hit;
   });
-  world.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: 0xffd28a, transparent: true, opacity: 0.14 })));
+  world.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(constellation(pts)), new THREE.LineBasicMaterial({ color: 0xffd28a, transparent: true, opacity: 0.18, depthWrite: false })));
 
   // Interaction: hover/tap a star to see its name; tap again (or click) to fly to it and open the project
   const ray = new THREE.Raycaster();
